@@ -10,4 +10,5 @@ project {
     pipeline(ServiceMsg03)
     pipeline(Test04)
     pipeline(JobFailed05)
+    pipeline(StepId10)
 }
