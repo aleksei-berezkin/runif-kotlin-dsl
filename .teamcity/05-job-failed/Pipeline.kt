@@ -10,12 +10,18 @@ object JobFailed05 : Pipeline({
 
     repositories {
         repository(DslContext.settingsRoot)
+        repository(Root2, enabledByDefault = false)
     }
 
     job {
         id("Job1")
         name = "Job 1"
         allowReuse = false
+
+        repositories {
+            repository(DslContext.settingsRoot)
+            repository(Root2)
+        }
 
         steps {
             script {

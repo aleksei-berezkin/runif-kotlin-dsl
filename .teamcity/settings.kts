@@ -4,6 +4,7 @@ import runif.*
 version = "2026.1"
 
 project {
+    vcsRoot(Root2)
     pipeline(Status01)
     pipeline(StatusAndBranch01a)
     pipeline(Branch02)
