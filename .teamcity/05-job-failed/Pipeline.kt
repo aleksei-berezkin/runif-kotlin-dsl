@@ -26,7 +26,7 @@ object JobFailed05 : Pipeline({
         steps {
             script {
                 scriptContent = "echo 'Hi branch'"
-                executionMode = BuildStep.ExecutionMode.RUN_ONLY_ON_FAILURE // job-failed
+                executionMode = BuildStep.ExecutionMode.ALWAYS
             }
         }
     }
